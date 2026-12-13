@@ -480,7 +480,7 @@ Exemplos, screenshots e demonstrações destinadas a portfólio devem utilizar d
 
 Desenvolvido por **Jhonathan Dominick**, desenvolvedor de software com foco em backend Java.
 
-[LinkedIn](https://linkedin.com/in/jhonathan-dominick-013a36326) · [GitHub](https://github.com/JhonathanDominick)
+[LinkedIn](https://www.linkedin.com/in/jhonatan-dominick-013a36326/) · [GitHub](https://github.com/JhonathanDominick)
 
 ---
 
